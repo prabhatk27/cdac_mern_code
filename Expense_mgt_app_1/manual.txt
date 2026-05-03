@@ -1,0 +1,79 @@
+For Backend ==>
+------------------------
+
+npm start 
+----------------------------------------------------------------------------------
+
+
+for frontend ==>
+-----------------------
+cd react-app
+npm run dev
+
+----------------------------------------------------------------------------------
+
+Here are only the commands to create the frontend + backend folders and install all required dependencies (React + Vite + Express + MySQL).
+
+---
+
+# 📁 1. Create Root Project
+
+bash
+mkdir mern-mysql-app
+cd mern-mysql-app
+```
+
+-------------------------------------------------------------------------
+
+# ⚙️ 2. Backend Setup (Node + Express + MySQL)
+
+bash
+mkdir backend
+cd backend
+
+
+
+npm init -y
+npm install express mysql2 cors dotenv
+npm install nodemon --save-dev
+
+
+
+mkdir src
+cd src
+mkdir config controllers models routes middleware
+cd ../..
+```
+// you can add this ==> {npm install -g json server} Thunder client extention
+-----------------------------------------------------------------------------
+
+# 🎨 3. Frontend Setup (React + Vite)
+
+```bash
+npm create vite@latest frontend  / npm create vite folder_name
+cd frontend
+
+
+
+npm install
+npm install axios react-router-dom
+cd ..
+
+
+------------------------------------------------------------------------------
+
+# ▶️ 4. Run Commands (Optional)
+
+```bash
+cd backend
+npm run dev/npm start
+```
+
+```bash
+cd frontend
+npm run dev
+```
+
+---
+
+That’s it — folders + dependencies are ready.
